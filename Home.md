@@ -6,4 +6,4 @@
 <h2>开发团队<br>
 <h2>系统设计<br>
 <h2>数据<br>
-[[系统设计 - 数据|#系统设计 - 数据]]
+[[数据设计|https://github.com/Hexath06/ruanjiansheji2024/wiki/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1-%E2%80%90-%E6%95%B0%E6%8D%AE]]
